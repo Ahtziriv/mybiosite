@@ -1,0 +1,68 @@
+@charset "UTF-8";
+/* CSS Document */
+a:link {
+  color: #A58A89;
+	background-color: #fff;
+	padding: 10px 15px;
+	margin: 5px 15px;
+	border-radius: 5px;
+	text-decoration: none;
+}
+
+/* visited link */
+a:visited {
+  color: white;
+background-color: #E19DAC;
+padding: 10px 15px;
+margin: 5px 15px;
+	border-radius: 5px;
+}
+
+/* mouse over link */
+a:hover {
+  color: #e4dfda;
+}
+
+/* selected link */
+a:active {
+  color: #F0ECEB;
+}
+body {
+	background-color:#fff; 
+	color:#A58A89; 
+	font-family: "Times New Roman", Times, serif;
+	max-width: 1000px;
+	margin-left: auto;
+	margin-right: auto;
+}
+#header {
+	background-color: #A58A89; 
+	color:#e4dfda; 
+	font-size: 50px; 
+	padding: 25px; 
+	text-align: center;
+}
+#nav {
+	background-color: #A58A89; 
+	color: #fff; 
+	text-align: center; 
+	padding: 15px;
+}
+#content {
+	padding: 15px;
+}
+#footer {
+	background-color: #A58A89;
+	color: #e4dfda;
+	text-align: center;
+	padding: 15px;
+}
+.thirdcolumn {
+	width: 25%;
+	padding: 15px;
+	float: left;
+	margin: 10px;
+}
+.thirdcolumn:hover {
+	transform: scale(1.02);
+	transform: translateY(-5px);
